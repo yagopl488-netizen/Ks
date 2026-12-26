@@ -1,0 +1,20 @@
+ZONA DE COMBATE — COMPILAÇÃO AUTOMÁTICA DO APK
+
+Este pacote contém o projeto Godot e uma automação para compilar um APK Android de teste.
+O APK ainda NÃO está incluído: ele será produzido pelo GitHub Actions após o envio do projeto.
+
+PASSOS (podem ser feitos pelo navegador do celular):
+1. Entre em https://github.com e crie uma conta, se ainda não tiver.
+2. Crie um repositório novo chamado zona-de-combate. Deixe-o como Private se preferir.
+3. Envie TODOS os arquivos e pastas deste ZIP para a raiz do repositório. É importante manter a pasta .github/workflows/build-android.yml.
+4. Abra a aba Actions do repositório.
+5. Se aparecer um aviso para habilitar Actions, habilite.
+6. Selecione “Compilar APK Android” e toque em “Run workflow”. (Um push na branch main/master também inicia a compilação.)
+7. Aguarde o trabalho terminar. Se ficar verde, abra a execução e baixe “Zona-de-Combate-APK-Beta” em Artifacts.
+8. Extraia o ZIP do artifact no celular e toque no arquivo APK para instalar. O Android poderá pedir autorização para instalar apps dessa origem.
+
+IMPORTANTE:
+- O primeiro APK será uma compilação beta de depuração, não uma versão de Play Store.
+- A automação usa Godot 4.3 e Android SDK no servidor do GitHub.
+- A compilação também funciona como primeira verificação real dos scripts; erros do projeto aparecerão no log da execução.
+- Não publique o APK para distribuição ampla antes de testar em aparelhos reais e preparar assinatura de lançamento.

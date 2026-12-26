@@ -1,0 +1,18 @@
+ZONA DE COMBATE — ENVIO PELO SITE DO GITHUB
+
+1) Abra https://github.com/yagopl488-netizen/Ks
+2) Toque em Add file > Upload files.
+3) Envie o arquivo Zona_de_Combate_FONTE_PARA_GITHUB.zip (não precisa extrair).
+4) Confirme em Commit changes.
+5) Na página do repositório, toque em Add file > Create new file.
+6) No campo do nome, digite exatamente:
+   .github/workflows/build-android.yml
+7) Abra o arquivo build-android.yml que acompanha este pacote de instruções, copie TODO o conteúdo e cole no editor do GitHub.
+8) Toque em Commit changes.
+9) Abra a aba Actions. A compilação deve iniciar automaticamente após o commit do workflow. Se não iniciar, abra “Compilar APK Android”, toque em Run workflow e confirme.
+10) Quando terminar com sucesso (ícone verde), abra a execução e baixe o artifact “Zona-de-Combate-APK-Beta”.
+
+IMPORTANTE
+- O ZIP contém o projeto Godot com os arquivos na raiz interna; o workflow os extrai automaticamente.
+- Se a execução falhar, envie uma captura da tela do erro/Logs para que eu ajuste o workflow ou o projeto.
+- Ainda não é um APK compilado. O APK só existirá depois que o GitHub Actions concluir a compilação com sucesso.
